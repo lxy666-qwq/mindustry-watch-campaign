@@ -179,8 +179,16 @@ public class CampaignIncidents{
     private static void grant(int basic, int graphite){
         var core = state.rules.defaultTeam.core();
         var item = state.rules.planet == Planets.erekir ? Items.beryllium : Items.copper;
-        Call.setItem(core, item, Math.min(core.getMaximumAccepted(item), core.items.get(item) + basic));
-        Call.setItem(core, Items.graphite, Math.min(core.getMaximumAccepted(Items.graphite), core.items.get(Items.graphite) + graphite));
+        //Incinerating cores accept excess deliveries, but may only store up to their actual capacity.
+        core.handleStack(item, basic, null);
+        core.handleStack(Items.graphite, graphite, null);
+    }
+
+    private static String effect(String kind){
+        if(state.rules.tags.getBool(prefix + "claimed")){
+            return text(kind.equals("relay") ? "relay.claimed" : "crew.claimed");
+        }
+        return text("kind." + kind);
     }
 
     private static void announce(String message){
@@ -199,7 +207,7 @@ public class CampaignIncidents{
             result.append("\n").append(chinese() ? "标记位置 " : "Marker ").append(Point2.x(point)).append(", ").append(Point2.y(point))
                 .append(" · ").append(Mathf.floor(tags.getFloat(prefix + "held"))).append(kind.equals("relay") ? "/10s" : "/5s")
                 .append(kind.equals("salvage") ? " · " + tags.getInt(prefix + "collected") + "/3" : "");
-        }else result.append("\n").append(text("kind." + kind));
+        }else result.append("\n").append(effect(kind));
         return result.toString();
     }
 
@@ -231,8 +239,8 @@ public class CampaignIncidents{
         var dialog = new BaseDialog(title(event));
         Table body = new Table();
         float width = Math.min(600f, Core.graphics.getWidth() / Scl.scl(1f) - 80f);
-        body.add(story(event)).wrap().width(width).left().row();
-        body.add(text("kind." + event.getString("kind"))).wrap().width(width).left().padTop(15f).row();
+        if(!state.rules.tags.getBool(prefix + "claimed")) body.add(story(event)).wrap().width(width).left().row();
+        body.add(effect(event.getString("kind"))).wrap().width(width).left().padTop(15f).row();
         if(!state.rules.tags.getBool(prefix + "claimed")){
             String kind = event.getString("kind");
             if(kind.equals("dispatch") || kind.equals("jam")){

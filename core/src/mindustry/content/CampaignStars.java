@@ -139,6 +139,18 @@ public class CampaignStars{
             carriedAssets.clear();
             if(active() && !net.active()){
                 readCarriedAssets();
+                // Existing Erekir runs stored the original lead post in mission research.
+                var rules = state.rules;
+                if(!rules.tags.getBool(prefix + "native") && rules.planet == Planets.erekir &&
+                    branchIndex(currentPreset()) < 0 && rules.researched.remove(WatchHeroes.post)){
+                    rules.researched.add(WatchHeroes.erekirPost);
+                    if(rules.blockWhitelist){
+                        rules.bannedBlocks.remove(WatchHeroes.post);
+                        rules.bannedBlocks.add(WatchHeroes.erekirPost);
+                    }else{
+                        rules.bannedBlocks.remove(WatchHeroes.erekirPost);
+                    }
+                }
                 if(currentMode() == Mode.TACTICAL) loadFlows();
             }
         });

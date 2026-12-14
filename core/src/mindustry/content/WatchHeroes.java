@@ -19,7 +19,7 @@ import static mindustry.type.ItemStack.*;
 /** One optional, finite deployment per star mission; native units handle control and save data. */
 public class WatchHeroes{
     public static UnitType sentinel;
-    public static SentinelPost post;
+    public static SentinelPost post, erekirPost;
     public static final String deployedKey = "stars.sentinel.deployed";
 
     public static void load(){
@@ -28,6 +28,7 @@ public class WatchHeroes{
         sentinel.controller = u -> new CommandAI();
         sentinel.flying = sentinel.lowAltitude = true;
         sentinel.isEnemy = false;
+        sentinel.envDisabled &= ~Env.scorching;
         sentinel.health = 180f;
         sentinel.speed = 2.2f;
         sentinel.accel = 0.1f;
@@ -54,7 +55,8 @@ public class WatchHeroes{
                 frontColor = Color.white;
             }};
         }});
-        post = new SentinelPost("watch-sentinel-post");
+        post = new SentinelPost("watch-sentinel-post", Items.lead);
+        erekirPost = new SentinelPost("watch-sentinel-post-erekir", Items.beryllium);
     }
 
     public static boolean available(){
@@ -63,9 +65,9 @@ public class WatchHeroes{
     }
 
     public static class SentinelPost extends Block{
-        public SentinelPost(String name){
+        public SentinelPost(String name, Item frameMaterial){
             super(name);
-            requirements(Category.units, with(Items.lead, 60, Items.silicon, 40));
+            requirements(Category.units, with(frameMaterial, 60, Items.silicon, 40));
             size = 2;
             health = 260;
             solid = configurable = destructible = true;
@@ -86,7 +88,8 @@ public class WatchHeroes{
         public class SentinelPostBuild extends Building{
             public boolean canDeploy(){
                 var core = team.core();
-                return available() && team == state.rules.defaultTeam &&
+                return available() && !state.gameOver && sentinel.supportsEnv(state.rules.env) &&
+                    team == state.rules.defaultTeam &&
                     !state.rules.tags.getBool(deployedKey) && core != null &&
                     core.items.get(Items.graphite) >= 40 && core.items.get(Items.silicon) >= 30;
             }

@@ -60,10 +60,16 @@ public class WatchCampaignTests{
         }
     }
 
+    static java.util.stream.Stream<Arguments> branchModes(){
+        return java.util.stream.IntStream.range(0, stages.length).boxed().flatMap(level ->
+            java.util.Arrays.stream(CampaignStars.Mode.values()).map(mode -> Arguments.of(level, mode)));
+    }
+
     @ParameterizedTest
-    @ValueSource(ints = {0, 1, 2, 3, 4, 5, 6, 7, 8, 9})
-    void everyTransitionRunsOnceAndLeavesMainRoute(int level){
-        load(level);
+    @MethodSource("branchModes")
+    void everyTransitionRunsOnceAndLeavesMainRoute(int level, CampaignStars.Mode mode){
+        CampaignStars.loadMission(sectors[level], mode);
+        logic.play();
         var stage = stages[level];
         for(var event : stage.encounters()){
             state.wave = event.wave() - 1;
@@ -73,11 +79,11 @@ public class WatchCampaignTests{
             WatchCampaignEvents.beforeWave();
             assertTrue(WatchCampaignEvents.done(event));
             var inventory = state.rules.defaultTeam.core().items;
-            int copper = inventory.get(Items.copper), coal = inventory.get(Items.coal), silicon = inventory.get(Items.silicon);
+            int copper = inventory.get(Items.copper), graphite = inventory.get(Items.graphite), titanium = inventory.get(Items.titanium);
             WatchCampaignEvents.beforeWave();
             assertEquals(copper, inventory.get(Items.copper));
-            assertEquals(coal, inventory.get(Items.coal));
-            assertEquals(silicon, inventory.get(Items.silicon));
+            assertEquals(graphite, inventory.get(Items.graphite));
+            assertEquals(titanium, inventory.get(Items.titanium));
             var core = WatchMapGenerator.core(stage.size());
             var spawn = WatchMapGenerator.primary(stage.size());
             assertTrue(reachable(spawn.x, spawn.y, false).contains(world.tile(core.x, core.y).pos()), "route lost after " + event);
@@ -156,6 +162,17 @@ public class WatchCampaignTests{
         assertFalse(world.build(alreadyOff.pos()).enabled);
         assertTrue(newGenerator.enabled);
         assertFalse(WatchCampaignEvents.blackoutActive());
+    }
+
+    @Test
+    void supplyCannotOverfillAnIncineratingCore(){
+        load(0);
+        var core = state.rules.defaultTeam.core();
+        state.rules.coreIncinerates = true;
+        core.items.set(Items.copper, core.storageCapacity - 1);
+        state.wave = stages[0].waveOf(Change.supply);
+        WatchCampaignEvents.beforeWave();
+        assertEquals(core.storageCapacity, core.items.get(Items.copper));
     }
 
     @Test

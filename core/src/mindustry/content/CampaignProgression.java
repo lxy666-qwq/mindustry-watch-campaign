@@ -75,7 +75,7 @@ public class CampaignProgression{
         if(erekir){
             return switch(index){
                 case 0 -> Seq.with(Blocks.breach, WatchRewardBlocks.fieldBandage);
-                case 1 -> Seq.with(Blocks.diffuse, WatchHeroes.post);
+                case 1 -> Seq.with(Blocks.diffuse, WatchHeroes.erekirPost);
                 case 2 -> Seq.with(Blocks.ventCondenser, Blocks.reinforcedConduit);
                 case 3 -> Seq.with(Blocks.diffuse, Blocks.shipFabricator);
                 case 4 -> Seq.with(Blocks.disperse);

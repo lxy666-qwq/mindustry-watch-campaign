@@ -188,7 +188,8 @@ public class CampaignStarsDialog extends BaseDialog{
                 planets.button(planet.localizedName, Styles.flatTogglet, () -> {
                     selectedPlanet = planet;
                     rebuildTree(tree);
-                }).width(210f).height(52f).pad(4f).checked(button -> selectedPlanet == planet);
+                }).width(210f).height(52f).pad(4f).checked(button -> selectedPlanet == planet)
+                    .disabled(button -> !CampaignProgression.planetUnlocked(planet)).get().name = "route-tree-planet-" + planet.name;
             }
         }).row();
         Seq<SectorPreset> levels = CampaignStars.mainLevels(selectedPlanet);

@@ -132,8 +132,8 @@ public class WatchCampaignEvents{
         }
     }
 
-    private static void grant(Building core, mindustry.type.Item item, int amount){
-        Call.setItem(core, item, Math.min(core.getMaximumAccepted(item), core.items.get(item) + amount));
+    private static void grant(mindustry.world.blocks.storage.CoreBlock.CoreBuild core, mindustry.type.Item item, int amount){
+        Call.setItem(core, item, Math.min(core.storageCapacity, core.items.get(item) + amount));
     }
 
     private static void clearNatural(Tile tile){
