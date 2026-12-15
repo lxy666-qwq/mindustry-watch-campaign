@@ -1,0 +1,169 @@
+﻿区域,关卡,关卡ID,模式,最佳局来源,成绩,本局星数,上限,结算局数,取胜局数,最佳局编号
+塞普罗,零号地区,groundZero,普通,正常,满星,3,3,1,1,12-14/新档-01
+塞普罗,零号地区,groundZero,英雄,正常,满星,1,1,1,1,12-14/新档-03
+塞普罗,零号地区,groundZero,战术,正常,满星,1,1,2,2,12-14/跨星球-22
+塞普罗,盐碱荒滩,saltFlats,普通,选图,未取胜,0,3,1,0,arena/map-saltFlats-NORMAL
+塞普罗,盐碱荒滩,saltFlats,英雄,选图,未取胜,0,1,1,0,arena/map-saltFlats-HEROIC
+塞普罗,盐碱荒滩,saltFlats,战术,选图,未取胜,0,1,1,0,arena/map-saltFlats-TACTICAL
+塞普罗,实验禁区,testingGrounds,普通,选图,未取胜,0,3,1,0,arena/map-testingGrounds-NORMAL
+塞普罗,实验禁区,testingGrounds,英雄,选图,未取胜,0,1,1,0,arena/map-testingGrounds-HEROIC
+塞普罗,实验禁区,testingGrounds,战术,选图,未取胜,0,1,1,0,arena/map-testingGrounds-TACTICAL
+塞普罗,冰冻森林,frozenForest,普通,正常,满星,3,3,1,1,12-14/新档-07
+塞普罗,冰冻森林,frozenForest,英雄,正常,满星,1,1,1,1,12-14/新档-10
+塞普罗,冰冻森林,frozenForest,战术,正常,满星,1,1,1,1,12-14/新档-08
+塞普罗,生物质合成区,biomassFacility,普通,正常,未取胜,0,3,4,0,griddef/line-biomassFacility-NORMAL
+塞普罗,生物质合成区,biomassFacility,英雄,选图,未取胜,0,1,1,0,arena/map-biomassFacility-HEROIC
+塞普罗,生物质合成区,biomassFacility,战术,选图,未取胜,0,1,1,0,arena/map-biomassFacility-TACTICAL
+塞普罗,孢染丛林,taintedWoods,普通,选图,未取胜,0,3,1,0,arena/map-taintedWoods-NORMAL
+塞普罗,孢染丛林,taintedWoods,英雄,选图,未取胜,0,1,1,0,arena/map-taintedWoods-HEROIC
+塞普罗,孢染丛林,taintedWoods,战术,选图,未取胜,0,1,1,0,arena/map-taintedWoods-TACTICAL
+塞普罗,陨坑战场,crateredBattleground,普通,正常,满星,3,3,1,1,12-14/新档-09
+塞普罗,陨坑战场,crateredBattleground,英雄,正常,满星,1,1,8,4,12-14/旧档-39
+塞普罗,陨坑战场,crateredBattleground,战术,正常,满星,1,1,3,2,12-14/旧档-28
+塞普罗,遗迹海岸,ruinousShores,普通,正常,满星,3,3,22,10,marine/south-1
+塞普罗,遗迹海岸,ruinousShores,英雄,正常,未取胜,0,1,1,0,shore/HEROIC
+塞普罗,遗迹海岸,ruinousShores,战术,正常,未取胜,0,1,2,0,shore/TACTICAL-2
+塞普罗,深险峡湾,perilousHarbor,普通,选图,未取胜,0,3,1,0,arena/map-perilousHarbor-NORMAL
+塞普罗,深险峡湾,perilousHarbor,英雄,选图,未取胜,0,1,1,0,arena/map-perilousHarbor-HEROIC
+塞普罗,深险峡湾,perilousHarbor,战术,选图,未取胜,0,1,1,0,arena/map-perilousHarbor-TACTICAL
+塞普罗,工业区 32M,facility32m,普通,选图,未取胜,0,3,1,0,arena/map-facility32m-NORMAL
+塞普罗,工业区 32M,facility32m,英雄,选图,未取胜,0,1,1,0,arena/map-facility32m-HEROIC
+塞普罗,工业区 32M,facility32m,战术,选图,未取胜,0,1,1,0,arena/map-facility32m-TACTICAL
+塞普罗,风吹群岛,windsweptIslands,普通,正常,未取胜,0,3,4,0,arena/map-windsweptIslands-NORMAL
+塞普罗,风吹群岛,windsweptIslands,英雄,选图,未取胜,0,1,1,0,arena/map-windsweptIslands-HEROIC
+塞普罗,风吹群岛,windsweptIslands,战术,选图,未取胜,0,1,1,0,arena/map-windsweptIslands-TACTICAL
+塞普罗,绵延群山,stainedMountains,普通,选图,未取胜,0,3,1,0,arena/map-stainedMountains-NORMAL
+塞普罗,绵延群山,stainedMountains,英雄,选图,未取胜,0,1,1,0,arena/map-stainedMountains-HEROIC
+塞普罗,绵延群山,stainedMountains,战术,选图,未取胜,0,1,1,0,arena/map-stainedMountains-TACTICAL
+塞普罗,萃取前哨,extractionOutpost,普通,选图,未取胜,0,3,1,0,arena/map-extractionOutpost-NORMAL
+塞普罗,萃取前哨,extractionOutpost,英雄,选图,未取胜,0,1,1,0,arena/map-extractionOutpost-HEROIC
+塞普罗,萃取前哨,extractionOutpost,战术,选图,未取胜,0,1,1,0,arena/map-extractionOutpost-TACTICAL
+塞普罗,边际海湾,coastline,普通,选图,未取胜,0,3,1,0,arena/map-coastline-NORMAL
+塞普罗,边际海湾,coastline,英雄,选图,未取胜,0,1,1,0,arena/map-coastline-HEROIC
+塞普罗,边际海湾,coastline,战术,选图,未取胜,0,1,1,0,arena/map-coastline-TACTICAL
+塞普罗,风化海峡,weatheredChannels,普通,选图,未取胜,0,3,1,0,arena/map-weatheredChannels-NORMAL
+塞普罗,风化海峡,weatheredChannels,英雄,选图,未取胜,0,1,1,0,arena/map-weatheredChannels-HEROIC
+塞普罗,风化海峡,weatheredChannels,战术,选图,未取胜,0,1,1,0,arena/map-weatheredChannels-TACTICAL
+塞普罗,海军要塞,navalFortress,普通,选图,未取胜,0,3,1,0,arena/map-navalFortress-NORMAL
+塞普罗,海军要塞,navalFortress,英雄,选图,未取胜,0,1,1,0,arena/map-navalFortress-HEROIC
+塞普罗,海军要塞,navalFortress,战术,选图,未取胜,0,1,1,0,arena/map-navalFortress-TACTICAL
+塞普罗,边陲哨站,frontier,普通,选图,满星,3,3,2,1,frontier/sustain-01
+塞普罗,边陲哨站,frontier,英雄,选图,未取胜,0,1,3,0,frontier/follow-HEROIC-01
+塞普罗,边陲哨站,frontier,战术,选图,未取胜,0,1,4,0,frontier/follow-TACTICAL-01
+塞普罗,真菌通道,fungalPass,普通,选图,满星,3,3,2,1,fungal/f4
+塞普罗,真菌通道,fungalPass,英雄,选图,未取胜,0,1,2,0,fungal/f3-HEROIC
+塞普罗,真菌通道,fungalPass,战术,选图,未取胜,0,1,2,0,fungal/f3-TACTICAL
+塞普罗,菌疫峡谷,infestedCanyons,普通,选图,未取胜,0,3,1,0,arena/map-infestedCanyons-NORMAL
+塞普罗,菌疫峡谷,infestedCanyons,英雄,选图,未取胜,0,1,1,0,arena/map-infestedCanyons-HEROIC
+塞普罗,菌疫峡谷,infestedCanyons,战术,选图,未取胜,0,1,1,0,arena/map-infestedCanyons-TACTICAL
+塞普罗,环礁群岛,atolls,普通,选图,未取胜,0,3,1,0,arena/map-atolls-NORMAL
+塞普罗,环礁群岛,atolls,英雄,选图,未取胜,0,1,1,0,arena/map-atolls-HEROIC
+塞普罗,环礁群岛,atolls,战术,选图,未取胜,0,1,1,0,arena/map-atolls-TACTICAL
+塞普罗,沉没码头,sunkenPier,普通,选图,未取胜,0,3,1,0,arena/map-sunkenPier-NORMAL
+塞普罗,沉没码头,sunkenPier,英雄,选图,未取胜,0,1,1,0,arena/map-sunkenPier-HEROIC
+塞普罗,沉没码头,sunkenPier,战术,选图,未取胜,0,1,1,0,arena/map-sunkenPier-TACTICAL
+塞普罗,菌丝堡垒,mycelialBastion,普通,选图,未取胜,0,3,1,0,arena/map-mycelialBastion-NORMAL
+塞普罗,菌丝堡垒,mycelialBastion,英雄,选图,未取胜,0,1,1,0,arena/map-mycelialBastion-HEROIC
+塞普罗,菌丝堡垒,mycelialBastion,战术,选图,未取胜,0,1,1,0,arena/map-mycelialBastion-TACTICAL
+塞普罗,增生区,overgrowth,普通,选图,未取胜,0,3,1,0,arena/map-overgrowth-NORMAL
+塞普罗,增生区,overgrowth,英雄,选图,未取胜,0,1,1,0,arena/map-overgrowth-HEROIC
+塞普罗,增生区,overgrowth,战术,选图,未取胜,0,1,1,0,arena/map-overgrowth-TACTICAL
+塞普罗,焦油田,tarFields,普通,选图,未取胜,0,3,1,0,arena/map-tarFields-NORMAL
+塞普罗,焦油田,tarFields,英雄,选图,未取胜,0,1,1,0,arena/map-tarFields-HEROIC
+塞普罗,焦油田,tarFields,战术,选图,未取胜,0,1,1,0,arena/map-tarFields-TACTICAL
+塞普罗,冲击区 0078,impact0078,普通,选图,未取胜,0,3,1,0,arena/map-impact0078-NORMAL
+塞普罗,冲击区 0078,impact0078,英雄,选图,未取胜,0,1,1,0,arena/map-impact0078-HEROIC
+塞普罗,冲击区 0078,impact0078,战术,选图,未取胜,0,1,1,0,arena/map-impact0078-TACTICAL
+塞普罗,荒芜裂谷,desolateRift,普通,选图,未取胜,0,3,1,0,arena/map-desolateRift-NORMAL
+塞普罗,荒芜裂谷,desolateRift,英雄,选图,未取胜,0,1,1,0,arena/map-desolateRift-HEROIC
+塞普罗,荒芜裂谷,desolateRift,战术,选图,未取胜,0,1,1,0,arena/map-desolateRift-TACTICAL
+塞普罗,核裂阵,nuclearComplex,普通,选图,未取胜,0,3,1,0,arena/map-nuclearComplex-NORMAL
+塞普罗,核裂阵,nuclearComplex,英雄,选图,未取胜,0,1,1,0,arena/map-nuclearComplex-HEROIC
+塞普罗,核裂阵,nuclearComplex,战术,选图,未取胜,0,1,1,0,arena/map-nuclearComplex-TACTICAL
+塞普罗,海滨船厂,littoralShipyard,普通,选图,未取胜,0,3,1,0,arena/map-littoralShipyard-NORMAL
+塞普罗,海滨船厂,littoralShipyard,英雄,选图,未取胜,0,1,1,0,arena/map-littoralShipyard-HEROIC
+塞普罗,海滨船厂,littoralShipyard,战术,选图,未取胜,0,1,1,0,arena/map-littoralShipyard-TACTICAL
+塞普罗,行星发射终端,planetaryTerminal,普通,选图,未取胜,0,3,1,0,arena/map-planetaryTerminal-NORMAL
+塞普罗,行星发射终端,planetaryTerminal,英雄,选图,未取胜,0,1,1,0,arena/map-planetaryTerminal-HEROIC
+塞普罗,行星发射终端,planetaryTerminal,战术,选图,未取胜,0,1,1,0,arena/map-planetaryTerminal-TACTICAL
+埃里克尔,始发地区,onset,普通,正常,满星,3,3,4,3,12-14/新档-20
+埃里克尔,始发地区,onset,英雄,正常,满星,1,1,1,1,12-14/跨星球-25
+埃里克尔,始发地区,onset,战术,正常,满星,1,1,1,1,12-14/跨星球-26
+埃里克尔,庇护前哨,aegis,普通,正常,满星,3,3,1,1,erekir-earned/aegis-NORMAL-01
+埃里克尔,庇护前哨,aegis,英雄,正常,满星,1,1,1,1,erekir-earned/aegis-HEROIC-01
+埃里克尔,庇护前哨,aegis,战术,正常,满星,1,1,1,1,erekir-earned/aegis-TACTICAL-01
+埃里克尔,岩浆湖,lake,普通,正常,满星,3,3,1,1,erekir-earned/lake-NORMAL-01
+埃里克尔,岩浆湖,lake,英雄,正常,满星,1,1,1,1,erekir-earned/lake-HEROIC-01
+埃里克尔,岩浆湖,lake,战术,正常,满星,1,1,1,1,erekir-earned/lake-TACTICAL-01
+埃里克尔,交错丘陵,intersect,普通,正常,满星,3,3,1,1,erekir-earned/intersect-NORMAL-01
+埃里克尔,交错丘陵,intersect,英雄,正常,未取胜,0,1,1,0,erekir-earned/intersect-HEROIC-01
+埃里克尔,交错丘陵,intersect,战术,正常,满星,1,1,1,1,erekir-earned/intersect-TACTICAL-01
+埃里克尔,风化山脉,atlas,普通,正常,未取胜,0,3,2,0,arena/test-atlas-NORMAL
+埃里克尔,风化山脉,atlas,英雄,选图,未取胜,0,1,1,0,arena/map-atlas-HEROIC
+埃里克尔,风化山脉,atlas,战术,选图,未取胜,0,1,1,0,arena/map-atlas-TACTICAL
+埃里克尔,横断山谷,split,普通,选图,满星,3,3,1,1,erekir-earned/split-NORMAL-pilot7
+埃里克尔,横断山谷,split,英雄,选图,满星,1,1,1,1,erekir-earned/split-HEROIC-pilot7
+埃里克尔,横断山谷,split,战术,选图,满星,1,1,2,2,erekir-earned/split-TACTICAL-pilot9
+埃里克尔,风蚀盆地,basin,普通,选图,未取胜,0,3,1,0,arena/map-basin-NORMAL
+埃里克尔,风蚀盆地,basin,英雄,选图,未取胜,0,1,1,0,arena/map-basin-HEROIC
+埃里克尔,风蚀盆地,basin,战术,选图,未取胜,0,1,1,0,arena/map-basin-TACTICAL
+埃里克尔,芳油湿地,marsh,普通,补研究,未取胜,0,3,1,0,marsh/wet1
+埃里克尔,芳油湿地,marsh,英雄,补研究,未取胜,0,1,1,0,marsh/wet-HEROIC
+埃里克尔,芳油湿地,marsh,战术,补研究,未取胜,0,1,1,0,marsh/wet-TACTICAL
+埃里克尔,横堑峰峦,peaks,普通,补研究,未取胜,0,3,6,0,peaks/NORMAL-g
+埃里克尔,横堑峰峦,peaks,英雄,补研究,未取胜,0,1,1,0,peaks/HEROIC
+埃里克尔,横堑峰峦,peaks,战术,补研究,未取胜,0,1,1,0,peaks/TACTICAL
+埃里克尔,贫瘠峡谷,ravine,普通,选图,未取胜,0,3,1,0,arena/map-ravine-NORMAL
+埃里克尔,贫瘠峡谷,ravine,英雄,选图,未取胜,0,1,1,0,arena/map-ravine-HEROIC
+埃里克尔,贫瘠峡谷,ravine,战术,选图,未取胜,0,1,1,0,arena/map-ravine-TACTICAL
+埃里克尔,破碎火山,caldera-erekir,普通,选图,未取胜,0,3,1,0,arena/map-caldera-erekir-NORMAL
+埃里克尔,破碎火山,caldera-erekir,英雄,选图,未取胜,0,1,1,0,arena/map-caldera-erekir-HEROIC
+埃里克尔,破碎火山,caldera-erekir,战术,选图,未取胜,0,1,1,0,arena/map-caldera-erekir-TACTICAL
+埃里克尔,晶石要塞,stronghold,普通,选图,未取胜,0,3,1,0,arena/map-stronghold-NORMAL
+埃里克尔,晶石要塞,stronghold,英雄,选图,未取胜,0,1,1,0,arena/map-stronghold-HEROIC
+埃里克尔,晶石要塞,stronghold,战术,选图,未取胜,0,1,1,0,arena/map-stronghold-TACTICAL
+埃里克尔,碳岩裂隙,crevice,普通,选图,未取胜,0,3,1,0,arena/test-crevice-NORMAL
+埃里克尔,碳岩裂隙,crevice,英雄,选图,未取胜,0,1,1,0,arena/map-crevice-HEROIC
+埃里克尔,碳岩裂隙,crevice,战术,选图,未取胜,0,1,1,0,arena/map-crevice-TACTICAL
+埃里克尔,平行岭谷,siege,普通,选图,未取胜,0,3,1,0,arena/map-siege-NORMAL
+埃里克尔,平行岭谷,siege,英雄,选图,未取胜,0,1,1,0,arena/map-siege-HEROIC
+埃里克尔,平行岭谷,siege,战术,选图,未取胜,0,1,1,0,arena/map-siege-TACTICAL
+埃里克尔,十字路口,crossroads,普通,选图,未取胜,0,3,1,0,arena/map-crossroads-NORMAL
+埃里克尔,十字路口,crossroads,英雄,选图,未取胜,0,1,1,0,arena/map-crossroads-HEROIC
+埃里克尔,十字路口,crossroads,战术,选图,未取胜,0,1,1,0,arena/map-crossroads-TACTICAL
+埃里克尔,岩溶洞穴,karst,普通,选图,未取胜,0,3,1,0,arena/map-karst-NORMAL
+埃里克尔,岩溶洞穴,karst,英雄,选图,未取胜,0,1,1,0,arena/map-karst-HEROIC
+埃里克尔,岩溶洞穴,karst,战术,选图,未取胜,0,1,1,0,arena/map-karst-TACTICAL
+埃里克尔,起源,origin,普通,选图,未取胜,0,3,1,0,arena/map-origin-NORMAL
+埃里克尔,起源,origin,英雄,选图,未取胜,0,1,1,0,arena/map-origin-HEROIC
+埃里克尔,起源,origin,战术,选图,未取胜,0,1,1,0,arena/map-origin-TACTICAL
+守望,01 · 绿谷前哨,watch-1,普通,正常,满星,3,3,1,1,12-14/新档-04
+守望,01 · 绿谷前哨,watch-1,英雄,正常,满星,1,1,1,1,12-14/新档-06
+守望,01 · 绿谷前哨,watch-1,战术,正常,满星,1,1,1,1,12-14/新档-05
+守望,02 · 双峡隘口,watch-2,普通,正常,满星,3,3,1,1,12-14/新档-11
+守望,02 · 双峡隘口,watch-2,英雄,正常,满星,1,1,1,1,12-14/新档-12
+守望,02 · 双峡隘口,watch-2,战术,正常,满星,1,1,1,1,12-14/新档-13
+守望,03 · 冰湖要塞,watch-3,普通,正常,满星,3,3,1,1,12-14/旧档-16
+守望,03 · 冰湖要塞,watch-3,英雄,正常,满星,1,1,1,1,12-14/旧档-17
+守望,03 · 冰湖要塞,watch-3,战术,正常,满星,1,1,1,1,12-14/旧档-19
+守望,04 · 洪泛河谷,watch-4,普通,正常,满星,3,3,1,1,12-14/旧档-40
+守望,04 · 洪泛河谷,watch-4,英雄,正常,满星,1,1,1,1,12-14/旧档-41
+守望,04 · 洪泛河谷,watch-4,战术,正常,满星,1,1,1,1,12-14/旧档-42
+守望,05 · 赤沙驿站,watch-5,普通,选图,满星,3,3,1,1,watch/W05-NORMAL-01
+守望,05 · 赤沙驿站,watch-5,英雄,选图,满星,1,1,3,3,watch/W05-HEROIC-03
+守望,05 · 赤沙驿站,watch-5,战术,选图,满星,1,1,1,1,watch/W05-TACTICAL-01
+守望,06 · 潮汐港湾,watch-6,普通,选图,满星,3,3,1,1,watch/W06-NORMAL-01
+守望,06 · 潮汐港湾,watch-6,英雄,选图,满星,1,1,3,2,watch/W06-HEROIC-03
+守望,06 · 潮汐港湾,watch-6,战术,选图,满星,1,1,2,2,watch/W06-TACTICAL-02
+守望,07 · 孢子迷林,watch-7,普通,选图,满星,3,3,1,1,watch/W07-NORMAL-01
+守望,07 · 孢子迷林,watch-7,英雄,选图,满星,1,1,6,6,watch/W07-HEROIC-07
+守望,07 · 孢子迷林,watch-7,战术,选图,满星,1,1,1,1,watch/W07-TACTICAL-01
+守望,08 · 雷暴高地,watch-8,普通,选图,满星,3,3,1,1,watch/W08-NORMAL-01
+守望,08 · 雷暴高地,watch-8,英雄,选图,满星,1,1,1,1,watch/W08-HEROIC-01
+守望,08 · 雷暴高地,watch-8,战术,选图,满星,1,1,1,1,watch/W08-TACTICAL-01
+守望,09 · 熔岩断层,watch-9,普通,选图,未取胜,0,3,5,0,watch/W09-NORMAL-03
+守望,09 · 熔岩断层,watch-9,英雄,选图,未取胜,0,1,1,0,watch/W09-HEROIC-01
+守望,09 · 熔岩断层,watch-9,战术,选图,未取胜,0,1,1,0,watch/W09-TACTICAL-01
+守望,10 · 终末堡垒,watch-10,普通,选图,未取胜,0,3,4,0,watch/W10-NORMAL-01
+守望,10 · 终末堡垒,watch-10,英雄,选图,未取胜,0,1,1,0,watch/W10-HEROIC-01
+守望,10 · 终末堡垒,watch-10,战术,选图,未取胜,0,1,1,0,watch/W10-TACTICAL-01

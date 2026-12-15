@@ -1,6 +1,6 @@
 # Mindustry：五星战役与守望支线
 
-**当前版本 v0.6.1**　[下载桌面版](https://github.com/lxy666-qwq/mindustry-watch-campaign/releases/tag/coursework-v0.6.1)　[本版验证记录](docs/verification-v0.6.1.md)
+**当前版本 v0.6.1**　[下载桌面版](https://github.com/lxy666-qwq/mindustry-watch-campaign/releases/tag/coursework-v0.6.1)　[发布时的验证](docs/verification-v0.6.1.md)　[实战记录](docs/playthrough-v0.6.1.md)
 
 ## 本次修复
 
@@ -22,7 +22,7 @@
 
 基于 Mindustry v160.7，把官方命名主线改为“普通三星＋英雄一星＋战术一星”的五星战役，并将原守望十关分布为主线附近的星数支线。保留原地图目标、地形与产线建设，通过核心保护、限时防御和设施任务增加重玩挑战。
 
-战役共 56 关、168 种任务、280 星。两张[连续战役地图](docs/ROUTE_MAP.md)把支线放在对应主线附近。v0.6.1 已对全部 168 种任务运行事件测试，实战通关按[当版结果](docs/verification-v0.6.1.md)单列。[过去版本的 41 个满分样例](docs/playthrough-v0.3.5.md)保留在历史记录中。
+战役共 56 关、168 种任务、280 星。两张[连续战役地图](docs/ROUTE_MAP.md)把支线放在对应主线附近。v0.6.1 已对全部 168 种任务运行事件测试，另有 [242 场引擎实战](docs/playthrough-v0.6.1.md)覆盖全部 168 种任务。39 种按正常进度进入，123 种直接选图，6 种另补前置研究。50 种拿到满分，其中 33 种来自正常进度。其余 118 种只有败局，保留预览标记。[过去版本的 41 个满分样例](docs/playthrough-v0.3.5.md)保留在历史记录中。
 
 原项目作者为 Anuken 及 Mindustry 社区；本仓库是课程实践的派生版本。原说明保存在 [README.upstream.md](README.upstream.md)。
 
